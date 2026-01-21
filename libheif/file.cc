@@ -39,7 +39,9 @@
 #include <cassert>
 #include <algorithm>
 
+#if !defined(__EMSCRIPTEN_STANDALONE_WASM__)
 #include "libheif/heif_cxx.h"
+#endif
 
 #if defined(__MINGW32__) || defined(__MINGW64__) || defined(_MSC_VER)
 
